@@ -26,7 +26,7 @@ const prefixMapping: Record<string, string> = {
   style: 'Code Style',
   test: 'Tests',
   build: 'Build',
-  ci: 'Continuous Integration',
+  ci: 'Continuous Integration', // eslint-disable-line id-length
   chore: 'Chores',
   misc: 'Miscellaneous',
 }
