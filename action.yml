@@ -26,7 +26,7 @@ inputs:
     required: false
 runs:
   using: 'node24'
-  main: 'dist/index.js'
+  main: 'dist/src/index.js'
 branding:
   color: 'green'
   icon: 'package'

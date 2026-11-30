@@ -8,10 +8,10 @@
     "url": "https://github.com/yakuhzi/action-release.git"
   },
   "type": "module",
-  "exports": "./dist/index.js",
+  "exports": "./dist/src/index.js",
   "scripts": {
     "build": "tsc",
-    "start": "node --env-file=.env ./dist/index.js",
+    "start": "node --env-file=.env ./dist/src/index.js",
     "start:dev": "npx @github/local-action . src/main.ts .env",
     "release": "./release.sh",
     "lint": "eslint .",
